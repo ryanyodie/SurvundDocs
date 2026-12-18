@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Survund Privacy Policy
 
-Last updated: [date]
+Last updated: 12/17/2026
 
 Survund is a game made by [your name or studio name] ("we").
 
@@ -28,4 +28,4 @@ Survund is a game made by [your name or studio name] ("we").
 
 **Changes.** If this ever changes, we will update this page and the date above before releasing a version that collects data.
 
-**Contact.** For questions about this policy, write to [your support email address].
+**Contact.** For questions about this policy, write to websitecontact.sacrament305@passinbox.com.
