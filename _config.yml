@@ -1,0 +1,8 @@
+# The Survund website: the support page and the privacy policy, served by GitHub Pages.
+# Copy this folder's three files to the top of a public repository and turn on Pages
+# (docs/GOOGLE_PLAY.md, "Putting the privacy policy online").
+title: Survund
+description: A shelter-building game. Support and privacy policy.
+theme: minima
+header_pages:
+  - privacy.md
