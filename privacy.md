@@ -8,7 +8,7 @@ permalink: /privacy/
 
 Last updated: 12/17/2026
 
-Survund is a game made by [your name or studio name] ("we").
+Survund is a game made by Yodian Technologies ("we").
 
 **We do not collect any data.**
 - Survund has no accounts, ads, analytics or tracking.
